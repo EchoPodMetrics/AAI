@@ -1,0 +1,2 @@
+-- Trigger a function restart by making a small change to force redeployment
+-- This is a dummy comment to force the function to restart and pick up the new secret
